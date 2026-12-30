@@ -1,4 +1,4 @@
-module github.com/michaelbrister/tf-module-azurerm-network-security-group/test
+module github.com/michaelbrister/terraform-azurerm-network-security-group/test
 
 go 1.26.0
 

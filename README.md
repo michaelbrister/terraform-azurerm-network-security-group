@@ -10,7 +10,7 @@ Place the calling root beside this module, configure AzureRM there and replace t
 
 ```hcl
 module "network_security_group" {
-  source              = "../tf-module-azurerm-network-security-group"
+  source              = "../terraform-azurerm-network-security-group"
   workload            = "orders"
   environment         = "dev"
   resource_group_name = "rg-orders"
@@ -22,8 +22,8 @@ module "network_security_group" {
 
 Terraform downloads these monitoring modules from GitHub at v0.1.0 during initialization.
 
-- `tf-module-azurerm-monitor-activity-log-alert`
-- `tf-module-azurerm-monitor-diagnostic-setting`
+- `terraform-azurerm-monitor-activity-log-alert`
+- `terraform-azurerm-monitor-diagnostic-setting`
 
 Run `make test` for offline checks, `make test-integration` for mocked provider plans and example validation, and `make check` for formatting, validation, TFLint, Trivy, documentation and tests. Refresh documentation with `make docs`. No live deployment is required.
 
@@ -45,8 +45,8 @@ Run `make test` for offline checks, `make test-integration` for mocked provider 
 
 | Name | Source | Version |
 | ---- | ------ | ------- |
-| <a name="module_activity_alert"></a> [activity\_alert](#module\_activity\_alert) | git::https://github.com/michaelbrister/tf-module-azurerm-monitor-activity-log-alert.git | v0.1.0 |
-| <a name="module_diagnostics"></a> [diagnostics](#module\_diagnostics) | git::https://github.com/michaelbrister/tf-module-azurerm-monitor-diagnostic-setting.git | v0.1.0 |
+| <a name="module_activity_alert"></a> [activity\_alert](#module\_activity\_alert) | git::https://github.com/michaelbrister/terraform-azurerm-monitor-activity-log-alert.git | v0.1.0 |
+| <a name="module_diagnostics"></a> [diagnostics](#module\_diagnostics) | git::https://github.com/michaelbrister/terraform-azurerm-monitor-diagnostic-setting.git | v0.1.0 |
 
 ## Resources
 
